@@ -1,0 +1,14 @@
+../Core/Src/LCD.c:20:13:lcd_invalidate_cache	8	static
+../Core/Src/LCD.c:30:26:lcd_write_init_nibble	32	static
+../Core/Src/LCD.c:43:26:lcd_send_cmd_ex	32	static
+../Core/Src/LCD.c:56:26:lcd_send_data_ex	32	static
+../Core/Src/LCD.c:69:6:lcd_send_cmd	16	static
+../Core/Src/LCD.c:74:6:lcd_send_data	16	static
+../Core/Src/LCD.c:79:6:lcd_clear	8	static
+../Core/Src/LCD.c:84:6:lcd_put_cur	16	static
+../Core/Src/LCD.c:104:6:lcd_init	16	static
+../Core/Src/LCD.c:182:6:lcd_send_string	16	static
+../Core/Src/LCD.c:190:6:UI_System_Init	8	static
+../Core/Src/LCD.c:195:13:lcd_format_row	24	static
+../Core/Src/LCD.c:211:6:UI_System_Update	48	static
+../Core/Src/LCD.c:250:6:UI_System_Process	16	static

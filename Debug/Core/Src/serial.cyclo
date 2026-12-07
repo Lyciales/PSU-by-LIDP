@@ -1,0 +1,10 @@
+../Core/Src/serial.c:18:16:Calculate_Checksum	2
+../Core/Src/serial.c:26:16:Is_Broadcast_Address	1
+../Core/Src/serial.c:31:6:RS485_Init	1
+../Core/Src/serial.c:48:19:RS485_Send_Frame_DMA	7
+../Core/Src/serial.c:84:13:Process_Valid_Frame	2
+../Core/Src/serial.c:94:9:RS485_Pop_Frame	3
+../Core/Src/serial.c:105:6:RS485_Parse_Byte	17
+../Core/Src/serial.c:164:6:RS485_RxEvent_Handler	3
+../Core/Src/serial.c:183:6:RS485_TxCplt_Handler	1
+../Core/Src/serial.c:189:6:RS485_Error_Handler	3

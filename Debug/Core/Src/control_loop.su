@@ -1,0 +1,10 @@
+../Core/Src/control_loop.c:163:6:Control_SetTarget	32	static,ignoring_inline_asm
+../Core/Src/control_loop.c:172:9:Control_SetSine	32	static,ignoring_inline_asm
+../Core/Src/control_loop.c:193:6:Control_StopSine	24	static,ignoring_inline_asm
+../Core/Src/control_loop.c:204:9:Control_IsSineEnabled	4	static
+../Core/Src/control_loop.c:208:9:Control_SetGains	40	static,ignoring_inline_asm
+../Core/Src/control_loop.c:230:9:Control_SetGainsRL	48	static,ignoring_inline_asm
+../Core/Src/control_loop.c:256:6:Control_GetGains	40	static,ignoring_inline_asm
+../Core/Src/control_loop.c:266:6:Control_GetRL	32	static,ignoring_inline_asm
+../Core/Src/control_loop.c:275:14:FF_Calc	16	static
+../Core/Src/control_loop.c:280:6:Control_UpdateLoop_ISR	40	static

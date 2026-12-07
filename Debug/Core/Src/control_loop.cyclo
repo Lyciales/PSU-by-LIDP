@@ -1,0 +1,10 @@
+../Core/Src/control_loop.c:163:6:Control_SetTarget	1
+../Core/Src/control_loop.c:172:9:Control_SetSine	8
+../Core/Src/control_loop.c:193:6:Control_StopSine	1
+../Core/Src/control_loop.c:204:9:Control_IsSineEnabled	1
+../Core/Src/control_loop.c:208:9:Control_SetGains	10
+../Core/Src/control_loop.c:230:9:Control_SetGainsRL	14
+../Core/Src/control_loop.c:256:6:Control_GetGains	5
+../Core/Src/control_loop.c:266:6:Control_GetRL	3
+../Core/Src/control_loop.c:275:14:FF_Calc	1
+../Core/Src/control_loop.c:280:6:Control_UpdateLoop_ISR	14
